@@ -6,7 +6,7 @@ namespace Assignment2_oop
     internal class Program
     {
         static void Main(string[] args)
-        {  
+        {
             //Part 01
             #region Question1
             //Answer the following question
@@ -20,6 +20,21 @@ namespace Assignment2_oop
             //Classes are more suitable for large applications because they support inheritance,
             //polymorphism, and reference sharing.They also make it easier to 
             //organize and manage complex objects and relationships between them.
+
+            #endregion
+
+
+            #region Question2
+            // a) Which class is the parent class? shipment class 
+
+
+            //b) Which class is the child class? ExpressShipment class 
+
+            //c) What members are inherited by ExpressShipment? Trackingcode
+
+            //d) Why is inheritance better than duplicating the same code in multiple classes? 
+            //Because it promotes code reusability, reduces redundancy,
+            //and makes the code easier to maintain and update  and achive dry principle (Don't Repeat Yourself) 
 
             #endregion
 
