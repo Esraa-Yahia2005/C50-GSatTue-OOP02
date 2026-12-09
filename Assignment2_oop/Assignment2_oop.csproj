@@ -7,8 +7,5 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\..\Assignment1_oop_Roote\Assignment1_oop_Roote\Assignment1_oop_Roote.csproj" />
-  </ItemGroup>
-
+  
 </Project>

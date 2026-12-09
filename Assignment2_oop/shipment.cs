@@ -1,4 +1,4 @@
-﻿using Assignment1_oop_Roote;
+﻿
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -39,7 +39,7 @@ namespace Assignment2_oop
 
         }
 
-        public decimal EstimatedCost
+        public virtual decimal EstimatedCost
         {
             get { return Weight * 10; }
         }
